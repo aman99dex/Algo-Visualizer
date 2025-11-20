@@ -1,0 +1,16 @@
+{
+  "name": "algo_visualizer",
+  "version": "1.0.0",
+  "description": "A algorithm visualizer application",
+  "homepage": "./",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": ""
+  },
+  "author": "Pratyush Sinha",
+  "license": "ISC",
+  "dependencies": {
+    "react-scripts": "^5.0.1"
+  }
+}
